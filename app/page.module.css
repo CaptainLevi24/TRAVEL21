@@ -1,0 +1,159 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 56px;
+  align-items: center;
+  padding: 64px 24px 80px;
+}
+
+.heading {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  margin: 12px 0 20px;
+}
+
+.intro {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  max-width: 46ch;
+}
+
+.actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 24px 0 28px;
+}
+
+.stat {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.statNumber {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 1.2rem;
+  color: var(--text);
+  margin-right: 4px;
+}
+
+.heroImage {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--border);
+}
+
+.heroImg {
+  object-fit: cover;
+}
+
+.snapshotsHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.viewAll {
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: var(--accent);
+}
+
+.snapshotGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.snapshot {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--border);
+}
+
+.snapshotImg {
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.snapshot:hover .snapshotImg {
+  transform: scale(1.04);
+}
+
+.tripsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.tripCard {
+  display: block;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.tripImageWrap {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--border);
+  margin-bottom: 14px;
+}
+
+.tripImage {
+  object-fit: cover;
+}
+
+.tripMeta {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.tripTitle {
+  font-size: 1.15rem;
+  margin: 0;
+}
+
+.moreLink {
+  margin-top: 36px;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 40px;
+  }
+
+  .heroImage {
+    order: -1;
+    aspect-ratio: 16 / 10;
+  }
+
+  .tripsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .snapshotGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tripsGrid {
+    grid-template-columns: 1fr;
+  }
+}

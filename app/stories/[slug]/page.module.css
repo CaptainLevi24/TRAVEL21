@@ -1,0 +1,52 @@
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 0 80px;
+}
+
+.back {
+  display: inline-block;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  margin-bottom: 24px;
+}
+
+.back:hover {
+  color: var(--accent);
+}
+
+.title {
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  margin: 8px 0 12px;
+}
+
+.tripLink {
+  display: inline-block;
+  font-size: 0.9rem;
+  color: var(--accent);
+  text-decoration: none;
+  margin-bottom: 28px;
+}
+
+.imageWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--border);
+  margin-bottom: 32px;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.body {
+  font-size: 1.08rem;
+}
+
+.body p {
+  margin-bottom: 1.3em;
+}
